@@ -1,0 +1,14 @@
+{
+  "description": "宝妈英文成长打卡 Taro 小程序",
+  "appid": "touristappid",
+  "projectname": "mom-english-taro",
+  "miniprogramRoot": "./",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": false
+  },
+  "compileType": "miniprogram",
+  "simulatorPluginLibVersion": {}
+}
